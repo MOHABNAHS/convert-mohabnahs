@@ -1,0 +1,43 @@
+/* بسم الله الرحمن الرحيم */
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: rgba(127, 255, 212, 0.604);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    text-align: center;
+    border-radius: 7px;
+    box-shadow: 1px 1px 10px gray;
+}
+
+#textBox {
+    margin-bottom: 15px;
+    outline: none;
+    font-size: 20px;
+    text-align: center;
+    border-radius: 7px;
+    border: 1px solid gray;
+}
+
+#submit {
+    font-size: 20px;
+    outline: none;
+    border: none;
+    background-color: rgba(255, 0, 0, 1);
+    color: white;
+    padding: 10px;
+    border-radius: 7px;
+    cursor: pointer;
+    transition: 200ms;
+}
+
+#submit:hover {
+    background-color: rgba(0, 0, 0, 0.87);
+    color: rgb(255, 55, 55);
+}
